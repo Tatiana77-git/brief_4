@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TalentHub</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  
+  <section class="banner">
+    <div class="banner-inner">
+      <h2>Trouvez la mission qui vous correspond.</h2>
+      <p>Découvrez des annonces claires, accessibles et adaptées à vos talents.
+         Publiez, éditez ou supprimez vos offres en toute simplicité.</p>
+      <a class="btn" href="/starter/home">Découvrez les offres</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>Les dernières annonces</h3>
+    <div class="grid">
+      <% data.slice(0, 3).forEach(job => { %>
+        <div class="card">
+          <h4><%= job.title %></h4>
+          <p><%= job.description %></p>
+          <div class="tags">
+            <% job.skills.forEach(skill => { %>
+              <span><%= skill %></span>
+            <% }) %>
+          </div>
+        </div>
+      <% }) %>
+    </div>
+
+    <div class="actions-right">
+      <a class="btn primary" href="/starter/home">Consulter toutes les annonces</a>
+    </div>
+  </section>
+
+</body>
+</html>

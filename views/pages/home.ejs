@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TalentHub</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+
+
+
+  <section class="section">
+
+  <div class="top-right">
+    <a class="btn primary" href="/global">Deposer une annonce</a>
+  </div>
+
+    <h3><%= data.length %> missions disponibles</h3>
+
+    <div class="grid">
+      <% data.forEach(job => { %>
+        <div class="card">
+          <h4><%= job.title %></h4>
+          <p><%= job.description %></p>
+          <div class="tags">
+            <% job.skills.forEach(skill => { %>
+              <span><%= skill %></span>
+            <% }) %>
+          </div>
+        </div>
+      <% }) %>
+    </div>
+  </section>
+
+</body>
+</html>
