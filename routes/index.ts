@@ -4,7 +4,7 @@ import globalRouter from "./global";
 
 
 export const router = Router();
-router.use(`/starter`, starterRouter);
+router.use(`/`, starterRouter);
 router.use (`/global`,globalRouter);
 
 

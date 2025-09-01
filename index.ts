@@ -4,7 +4,8 @@ import path from "path";
 import { router } from "./routes";
 
 const app = express();
-const PORT = 3001;
+const PORT = process.env.PORT || 3001;
+
 
 
 app.set("view engine", "ejs")
